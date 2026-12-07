@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://euwalteraugusto.github.io/sitemap.xml
